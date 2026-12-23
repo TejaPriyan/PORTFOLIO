@@ -1,0 +1,11 @@
+# Teja Priyan — 3D Developer Portfolio
+
+> Flagship interactive 3D developer portfolio universe by Teja Priyan built with Next.js, Three.js, React Three Fiber, and Framer Motion showcasing AI models, full-stack systems, and 3D WebGL engineering projects.
+
+## Live URLs
+- [3D Portfolio Experience](https://portfoliotejapriyan.vercel.app/)
+- [GitHub Profile](https://github.com/TejaPriyan)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/PORTFOLIO)
+
+## About Teja Priyan
+- AI/ML engineer, full-stack developer, and creative 3D WebGL builder creating open-source AI assistants, real-time multiplayer platforms, geospatial atlases, and browser games.
